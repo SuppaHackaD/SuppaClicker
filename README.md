@@ -1,4 +1,4 @@
-# 🖱️ SuppaClicker V7 - Advanced Hybrid Macro
+# 🖱️ SuppaClicker - Advanced Hybrid Macro
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Language](https://img.shields.io/badge/language-C-orange.svg)
@@ -59,3 +59,4 @@ Certifique-se de ter o **GCC (MinGW/WinLibs)** instalado em seu PATH.
 ---
 
 **El Psy Kongroo.**
+
