@@ -57,3 +57,5 @@ Certifique-se de ter o **GCC (MinGW/WinLibs)** instalado em seu PATH.
     * **F7:** Encerra o processo imediatamente (Kill-Switch).
 
 ---
+
+**El Psy Kongroo.**
